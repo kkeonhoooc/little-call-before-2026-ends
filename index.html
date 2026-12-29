@@ -273,14 +273,25 @@ button:hover {
 
 <script>
 function findFriend() {
-  const name = document.getElementById("friend").value.trim();
+  const name = document.getElementById("friend").value.trim().toLowerCase();
 
   if (!name) {
     alert("Please enter your name first!");
     return;
   }
 
-  alert("Hello, " + name + "! Your little letter is waiting. 💌");
+  const photo = name + ".jpg";
+
+  const image = new Image();
+  image.onload = function() {
+    alert("Hello, " + name + "! Your little letter is waiting. 💌");
+  };
+
+  image.onerror = function() {
+    alert("Sorry, we couldn't find your photo. Check the name!");
+  };
+
+  image.src = photo;
 }
 </script>
 </body>
