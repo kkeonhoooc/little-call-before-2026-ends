@@ -281,6 +281,20 @@ function findFriend() {
   }
 
   const photo = name + ".jpg";
+  const image = document.getElementById("friendPhoto");
+  const popup = document.getElementById("photoPopup");
+
+  image.onload = function() {
+    popup.style.display = "flex";
+  };
+
+  image.onerror = function() {
+    alert("Sorry, we couldn't find your photo. Check the name!");
+  };
+
+  image.src = photo;
+}
+  const photo = name + ".jpg";
 
   const image = new Image();
   image.onload = function() {
@@ -294,5 +308,9 @@ function findFriend() {
   image.src = photo;
 }
 </script>
+  <div id="photoPopup" style="display:none; position:fixed; inset:0; background:rgba(10,20,35,0.85); z-index:999; justify-content:center; align-items:center; flex-direction:column;">
+  <img id="friendPhoto" src="" style="width:220px; height:220px; object-fit:cover; border-radius:18px; border:5px solid #f5ead7;">
+  <p style="color:#f5ead7; font-size:20px;">Your letter is waiting 💌</p>
+</div>
 </body>
 </html>
