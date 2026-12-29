@@ -62,23 +62,26 @@ body {
   font-weight: bold;
 }
 
+
 .slot {
-  width: 22%;
-  height: 22%;
+  width: 16%;
+  height: 16%;
   position: absolute;
-  left: 39%;
-  top: 39%;
-  border-radius: 13px;
+  left: 42%;
+  top: 42%;
+  border-radius: 10px;
   overflow: hidden;
-  border: 4px solid #c2b49d;
+  border: 3px solid #c2b49d;
   background: #d1c6b3;
   display: grid;
   place-items: center;
   color: #34465a;
-  font-size: 12px;
+  font-size: 10px;
   text-align: center;
   box-shadow: 0 3px 8px #26364b33;
+  transform: rotate(var(--angle)) translateY(-230%);
 }
+
 
 .slot:nth-child(1) { --angle: 0deg; }
 .slot:nth-child(2) { --angle: 30deg; }
