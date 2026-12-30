@@ -308,32 +308,106 @@ document.getElementById("recipientName").textContent =
   Here's <span id="recipientName"></span>! Tap the photo to get your gift. 👀
 </p>
 </div>
-  <div id="letterPage" style="display:none; position:fixed; inset:0; z-index:1000; background:#b69b7c; padding:25px; box-sizing:border-box;">
+  <div id="letterPage" style="
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:1000;
+  overflow-y:auto;
+  background:
+    linear-gradient(135deg, #806448, #b69b7c, #72563f);
+  padding:35px 18px 60px;
+  box-sizing:border-box;
+">
 
-  <div style="max-width:600px; margin:30px auto; background:#f5ead7; min-height:75vh; padding:35px 25px; box-sizing:border-box; color:#34465a; box-shadow:0 15px 40px #26364b55;">
+  <div style="
+    max-width:520px;
+    margin:20px auto;
+    background:#f5ead7;
+    padding:38px 28px;
+    box-sizing:border-box;
+    color:#34465a;
+    box-shadow:0 12px 35px #080f1b66;
+    border:1px solid #d4c2a5;
+  ">
 
-    <p style="text-align:center; letter-spacing:3px;">A LITTLE LETTER</p>
+    <p style="
+      text-align:center;
+      letter-spacing:4px;
+      font-size:12px;
+    ">A LITTLE LETTER</p>
 
-    <h2 style="text-align:center;">
+    <div style="
+      border-top:1px solid #c2b49d;
+      margin:22px 0;
+    "></div>
+
+    <h2 style="
+      font-family:Georgia,serif;
+      font-weight:normal;
+      font-size:25px;
+    ">
       Dear <span id="letterRecipient"></span>,
     </h2>
 
-    <p style="line-height:1.8; margin-top:35px;">
+    <p style="
+      font-family:Georgia,serif;
+      font-size:16px;
+      line-height:2;
+      margin-top:30px;
+    ">
       Before this year comes to an end, I just want to say thank you
       for being a part of it.
     </p>
 
-    <p style="line-height:1.8;">
+    <p style="
+      font-family:Georgia,serif;
+      font-size:16px;
+      line-height:2;
+    ">
       I hope the year ahead brings you lovely moments, new adventures,
       and countless reasons to smile.
     </p>
 
-    <p style="margin-top:45px; text-align:right;">
-      With love,<br>
-      A Little Call 💌
+    <p style="
+      font-family:Georgia,serif;
+      line-height:2;
+      margin-top:40px;
+      text-align:right;
+    ">
+      dari orang ganteng,<br>
+      Vincent
     </p>
 
   </div>
+
+  <div style="
+    width:230px;
+    height:135px;
+    margin:25px auto 10px;
+    position:relative;
+    background:#e8d8bd;
+    border:2px solid #b7a184;
+    box-shadow:0 8px 20px #080f1b55;
+    overflow:hidden;
+  ">
+    <div style="
+      position:absolute;
+      inset:0;
+      background:#d6c2a3;
+      clip-path:polygon(0 0, 50% 55%, 100% 0);
+    "></div>
+
+    <div style="
+      position:absolute;
+      left:50%;
+      top:48%;
+      transform:translate(-50%,-50%);
+      font-size:25px;
+      color:#8b6d51;
+    ">✉</div>
+  </div>
+
 </div>
   <script>
 function openLetter() {
