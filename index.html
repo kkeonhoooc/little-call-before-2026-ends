@@ -225,18 +225,18 @@ button:hover {
   <section class="dial-area">
     <div class="pointer"></div>
     <div class="dial" id="dial">
-      <div class="slot">PHOTO 01</div>
-      <div class="slot">PHOTO 02</div>
-      <div class="slot">PHOTO 03</div>
-      <div class="slot">PHOTO 04</div>
-      <div class="slot">PHOTO 05</div>
-      <div class="slot">PHOTO 06</div>
-      <div class="slot">PHOTO 07</div>
-      <div class="slot">PHOTO 08</div>
-      <div class="slot">PHOTO 09</div>
-      <div class="slot">PHOTO 10</div>
-      <div class="slot">PHOTO 11</div>
-      <div class="slot">PHOTO 12</div>
+      <div class="slot">1</div>
+      <div class="slot">2</div>
+      <div class="slot">3</div>
+      <div class="slot">4</div>
+      <div class="slot">5</div>
+      <div class="slot">6</div>
+      <div class="slot">7</div>
+      <div class="slot">8</div>
+      <div class="slot">9</div>
+      <div class="slot">0</div>
+      <div class="slot">☎</div>
+      <div class="slot">✦</div>
     </div>
   </section>
 
@@ -272,6 +272,7 @@ button:hover {
 </main>
 
 <script>
+let dialRotation = 0;
 function findFriend() {
   const name = document.getElementById("friend").value.trim().toLowerCase();
 
@@ -279,6 +280,10 @@ function findFriend() {
     alert("Please enter your name first!");
     return;
   }
+
+  const dial = document.getElementById("dial");
+  dialRotation += 360;
+  dial.style.transform = `rotate(${dialRotation}deg)`;
 
   const photo = name + ".jpg";
   const image = document.getElementById("friendPhoto");
