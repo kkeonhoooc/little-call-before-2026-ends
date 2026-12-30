@@ -303,7 +303,9 @@ function findFriend() {
 </script>
   <div id="photoPopup" style="display:none; position:fixed; inset:0; background:rgba(10,20,35,0.85); z-index:999; justify-content:center; align-items:center; flex-direction:column;">
   <img id="friendPhoto" src="" style="width:220px; height:220px; object-fit:cover; border-radius:18px; border:5px solid #f5ead7;">
-  <p style="color:#f5ead7; font-size:20px;">Your letter is waiting 💌</p>
+  <p id="popupMessage" style="color:#f5ead7; font-size:20px;">
+  Here's <span id="recipientName"></span>! Tap the photo to get your gift. 👀
+</p>
 </div>
 </body>
 </html>
