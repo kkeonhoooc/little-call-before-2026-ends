@@ -275,7 +275,8 @@ button:hover {
 let dialRotation = 0;
 function findFriend() {
   const name = document.getElementById("friend").value.trim().toLowerCase();
-
+document.getElementById("recipientName").textContent =
+  name.charAt(0).toUpperCase() + name.slice(1);
   if (!name) {
     alert("Please enter your name first!");
     return;
@@ -303,7 +304,7 @@ function findFriend() {
 </script>
   <div id="photoPopup" style="display:none; position:fixed; inset:0; background:rgba(10,20,35,0.85); z-index:999; justify-content:center; align-items:center; flex-direction:column;">
   <img id="friendPhoto" src="" style="width:220px; height:220px; object-fit:cover; border-radius:18px; border:5px solid #f5ead7;">
-  <p id="popupMessage" style="color:#f5ead7; font-size:20px;">
+  <p id="popupMessage" style="color:#f5ead7; font-size:20px; text-align:center; width:100%;">
   Here's <span id="recipientName"></span>! Tap the photo to get your gift. 👀
 </p>
 </div>
