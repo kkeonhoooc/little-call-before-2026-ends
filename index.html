@@ -241,7 +241,7 @@ button:hover {
   </section>
 
   <section class="content">
-    <p class="eyebrow">DECEMBER 2026 · A YEAR TO REMEMBER</p>
+    <p class="eyebrow">HADIAH PENUTUP TAHUN · DARI VINCENT B.</p>
 
     <h1>A Little Call<br>Before 2027</h1>
 
@@ -380,52 +380,6 @@ document.getElementById("recipientName").textContent =
     </p>
 
   </div>
-
-  <div style="
-  width:250px;
-  height:165px;
-  margin:45px auto 15px;
-  position:relative;
-">
-
-  <!-- segitiga tutup amplop -->
-  <div style="
-    position:absolute;
-    top:0;
-    left:0;
-    width:0;
-    height:0;
-    border-left:125px solid transparent;
-    border-right:125px solid transparent;
-    border-bottom:70px solid #cbb493;
-  "></div>
-
-  <!-- badan amplop -->
-  <div style="
-    position:absolute;
-    top:70px;
-    left:0;
-    width:250px;
-    height:95px;
-    background:#e8d8bd;
-    border:2px solid #b7a184;
-    box-sizing:border-box;
-  "></div>
-
-  <!-- lipatan bawah amplop -->
-  <div style="
-    position:absolute;
-    top:70px;
-    left:0;
-    width:250px;
-    height:95px;
-    background:#d8c5a7;
-    clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%);
-  "></div>
-
-</div>
-
-</div>
    
     <div style="
       position:absolute;
@@ -443,7 +397,24 @@ document.getElementById("recipientName").textContent =
       color:#8b6d51;
     ">✉</div>
   </div>
+<div style="
+  text-align:center;
+  margin:25px auto 10px;
+">
+  <div style="
+    color:#f5ead7;
+    font-size:38px;
+    font-family:Georgia,serif;
+    animation:bounce 1.5s infinite;
+  ">↓</div>
+</div>
 
+<style>
+@keyframes bounce {
+  0%, 100% { transform:translateY(0); }
+  50% { transform:translateY(10px); }
+}
+</style>
 </div>
   <script>
 function openLetter() {
