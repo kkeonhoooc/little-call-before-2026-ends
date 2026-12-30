@@ -381,9 +381,10 @@ document.getElementById("recipientName").textContent =
 
   </div>
 
-<div style="
+<div onclick="showSky()" style="
   text-align:center;
   margin:25px auto 10px;
+  cursor:pointer;
 ">
   <div style="
     color:#f5ead7;
@@ -391,6 +392,68 @@ document.getElementById("recipientName").textContent =
     font-family:Georgia,serif;
     animation:bounce 1.5s infinite;
   ">↓</div>
+  <div id="newYearSky" style="
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:2000;
+  overflow:hidden;
+  background:linear-gradient(to bottom,#071426,#142943,#263b55);
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+">
+
+  <div class="stars">✦　·　✧　　·　✦　　✧</div>
+
+  <div class="firework fw1">✹</div>
+  <div class="firework fw2">✺</div>
+  <div class="firework fw3">✹</div>
+  <div class="firework fw4">✺</div>
+
+  <h1 style="
+  color:#f5ead7;
+  font-family:Georgia,serif;
+  font-size:34px;
+  letter-spacing:3px;
+  text-align:center;
+  text-shadow:0 0 15px #eacb91;
+  z-index:2;
+">
+  HAPPY NEW YEAR,<br>
+  <span id="skyRecipient"></span>
+</h1>
+
+</div>
+
+<style>
+.stars {
+  position:absolute;
+  top:12%;
+  color:#fff0c9;
+  font-size:24px;
+  letter-spacing:8px;
+}
+
+.firework {
+  position:absolute;
+  font-size:90px;
+  opacity:0;
+  animation:fireworks 2.5s infinite;
+}
+
+.fw1 { top:15%; left:12%; color:#f5c879; }
+.fw2 { top:25%; right:12%; color:#e9a8a8; animation-delay:.7s; }
+.fw3 { bottom:18%; left:22%; color:#a9c9df; animation-delay:1.3s; }
+.fw4 { bottom:20%; right:18%; color:#e8d8bd; animation-delay:1.9s; }
+
+@keyframes fireworks {
+  0% { opacity:0; transform:scale(.2) rotate(0deg); }
+  35% { opacity:1; transform:scale(1.2) rotate(45deg); }
+  70% { opacity:.8; transform:scale(1) rotate(90deg); }
+  100% { opacity:0; transform:scale(.2) rotate(135deg); }
+}
+</style>
 </div>
 
 <style>
@@ -409,6 +472,14 @@ function openLetter() {
 
   document.getElementById("photoPopup").style.display = "none";
   document.getElementById("letterPage").style.display = "block";
+}
+    function showSky() {
+  const name = document.getElementById("friend").value.trim();
+
+  document.getElementById("skyRecipient").textContent =
+    name.charAt(0).toUpperCase() + name.slice(1);
+
+  document.getElementById("newYearSky").style.display = "flex";
 }
 </script>
 </body>
