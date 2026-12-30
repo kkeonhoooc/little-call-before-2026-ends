@@ -488,9 +488,13 @@ function openLetter() {
 
   document.getElementById("newYearSky").style.display = "flex";
 }
+    function startMusic() {
+  const music = document.getElementById("backgroundMusic");
+  music.play();
+}
 </script>
   <audio id="backgroundMusic" loop preload="auto">
   <source src="./time_is_music_ytc_dewa_19_aku_milikmu_instrumental_visualization.m4a" type="audio/mp4">
 </audio>
-</body>
+<body onclick="startMusic()">
 </html>
