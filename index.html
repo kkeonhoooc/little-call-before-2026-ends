@@ -382,15 +382,49 @@ document.getElementById("recipientName").textContent =
   </div>
 
   <div style="
-    width:230px;
-    height:135px;
-    margin:25px auto 10px;
-    position:relative;
+  width:250px;
+  height:155px;
+  margin:45px auto 15px;
+  position:relative;
+">
+
+  <!-- segitiga atas -->
+  <div style="
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:0;
+    border-left:125px solid transparent;
+    border-right:125px solid transparent;
+    border-bottom:65px solid #cbb493;
+  "></div>
+
+  <!-- badan amplop -->
+  <div style="
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:250px;
+    height:95px;
     background:#e8d8bd;
     border:2px solid #b7a184;
-    box-shadow:0 8px 20px #080f1b55;
-    overflow:hidden;
-  ">
+    box-sizing:border-box;
+  "></div>
+
+  <!-- garis lipatan -->
+  <div style="
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:95px;
+    background:#d8c5a7;
+    clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%);
+  "></div>
+
+</div>
+   
     <div style="
       position:absolute;
       inset:0;
