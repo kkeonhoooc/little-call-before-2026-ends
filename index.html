@@ -303,10 +303,48 @@ document.getElementById("recipientName").textContent =
   
 </script>
   <div id="photoPopup" style="display:none; position:fixed; inset:0; background:rgba(10,20,35,0.85); z-index:999; justify-content:center; align-items:center; flex-direction:column;">
-  <img id="friendPhoto" src="" style="width:220px; height:220px; object-fit:cover; border-radius:18px; border:5px solid #f5ead7;">
+  <img id="friendPhoto" src="" onclick="openLetter()" style="width:220px; height:220px; object-fit:cover; border-radius:18px; border:5px solid #f5ead7; cursor:pointer;">
   <p id="popupMessage" style="color:#f5ead7; font-size:20px; text-align:center; width:100%;">
   Here's <span id="recipientName"></span>! Tap the photo to get your gift. 👀
 </p>
 </div>
+  <div id="letterPage" style="display:none; position:fixed; inset:0; z-index:1000; background:#b69b7c; padding:25px; box-sizing:border-box;">
+
+  <div style="max-width:600px; margin:30px auto; background:#f5ead7; min-height:75vh; padding:35px 25px; box-sizing:border-box; color:#34465a; box-shadow:0 15px 40px #26364b55;">
+
+    <p style="text-align:center; letter-spacing:3px;">A LITTLE LETTER</p>
+
+    <h2 style="text-align:center;">
+      Dear <span id="letterRecipient"></span>,
+    </h2>
+
+    <p style="line-height:1.8; margin-top:35px;">
+      Before this year comes to an end, I just want to say thank you
+      for being a part of it.
+    </p>
+
+    <p style="line-height:1.8;">
+      I hope the year ahead brings you lovely moments, new adventures,
+      and countless reasons to smile.
+    </p>
+
+    <p style="margin-top:45px; text-align:right;">
+      With love,<br>
+      A Little Call 💌
+    </p>
+
+  </div>
+</div>
+  <script>
+function openLetter() {
+  const name = document.getElementById("friend").value.trim();
+
+  document.getElementById("letterRecipient").textContent =
+    name.charAt(0).toUpperCase() + name.slice(1);
+
+  document.getElementById("photoPopup").style.display = "none";
+  document.getElementById("letterPage").style.display = "block";
+}
+</script>
 </body>
 </html>
